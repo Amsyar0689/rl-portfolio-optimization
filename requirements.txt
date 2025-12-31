@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+yfinance
+gymnasium
+shimmy>=0.2.1
+stable-baselines3
+scikit-learn
